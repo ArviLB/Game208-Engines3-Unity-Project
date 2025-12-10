@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - killblock
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - 
+  - 
+  - 
+  - Enemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BG3
+    uniqueID: 2177728095
+    locked: 0
+  - name: BG2
+    uniqueID: 2345964055
+    locked: 0
+  - name: BG1
+    uniqueID: 416856041
+    locked: 0
+  - name: BG0
+    uniqueID: 2012179899
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: InteriorBG
+    uniqueID: 953689323
+    locked: 0
+  - name: PLayer
+    uniqueID: 1560878795
+    locked: 0
+  - name: Foreground
+    uniqueID: 1600994151
+    locked: 0
+  m_RenderingLayers:
+  - Default
